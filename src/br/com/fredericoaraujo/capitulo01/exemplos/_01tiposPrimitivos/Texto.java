@@ -1,4 +1,4 @@
-package br.com.fredericoaraujo.capitulo01.exemplos._01tiposprimitivos;
+package br.com.fredericoaraujo.capitulo01.exemplos._01tiposPrimitivos;
 
 public class Texto {
 

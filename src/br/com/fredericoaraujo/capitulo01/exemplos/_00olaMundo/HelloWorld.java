@@ -1,4 +1,4 @@
-package br.com.fredericoaraujo.capitulo01.exemplos._00olamundo;
+package br.com.fredericoaraujo.capitulo01.exemplos._00olaMundo;
 
 public class HelloWorld {
 

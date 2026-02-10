@@ -1,4 +1,4 @@
-package br.com.fredericoaraujo.capitulo01.exemplos._02saidadedados;
+package br.com.fredericoaraujo.capitulo01.exemplos._02entradaEProcessamentoESaidaDeDados;
 
 public class SaidaDeDados {
     static void main() {
